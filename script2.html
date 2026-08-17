@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Script 2</title>
+     <style>
+    body{
+        background-color: #d56da3;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        align-items: center;
+    }
+ </style>
+    <script type="text/javascript">
+        function mediaAluno() {
+            let nota1 = parseFloat(prompt("Digite a primeira nota:"));
+            let nota2 = parseFloat(prompt("Digite a segunda nota:"));
+        
+            let media = (nota1 + nota2) / 2;
+        
+            if (media === 100) {
+                alert("Aluno aprovado com honras");
+            } else if (media >= 70) {
+                alert("Aluno aprovado");
+            } else {
+                alert("Aluno reprovado");
+            }
+        }mediaAluno();
+
+    </script>
+</head>
+<body>
+    <a href="index.html">Voltar para pagina inicial</a>
+</body>
+</html>

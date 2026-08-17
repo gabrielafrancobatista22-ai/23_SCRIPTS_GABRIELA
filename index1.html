@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vogal ou Consoante</title>
+
+<script>
+    function verificarLetra() {
+
+        let letra = document.getElementById("meuInput").value;
+
+        if (letra == "") {
+            alert("Digite uma letra");
+        }
+        else if (letra == "a" || letra == "e" || letra == "i" || letra == "o" || letra == "u" ||
+                 letra == "A" || letra == "E" || letra == "I" || letra == "O" || letra == "U") {
+            alert("É uma vogal");
+        }
+        else {
+            alert("É uma consoante");
+        }
+    }
+</script>
+
+</head>
+
+<body>
+
+<h2>Verificar letra</h2>
+
+<input type="text" id="meuInput" placeholder="Digite uma letra">
+
+<button onclick="verificarLetra()">Verificar</button>
+
+</body>
+</html>

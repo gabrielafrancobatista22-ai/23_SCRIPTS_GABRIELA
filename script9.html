@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Script 9</title>
+     <style>
+    body{
+        background-color: #d5609d;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        align-items: center;
+    }
+ </style>
+    <script>
+
+        function calcularFolha() {
+            let valorHora = Number(prompt("Digite o valor da hora trabalhada:"));
+            let horasTrabalhadas = Number(prompt("Digite a quantidade de horas trabalhadas no mês:"));
+            let salarioBruto = valorHora * horasTrabalhadas;
+            let percentualIR;
+
+            if (salarioBruto <= 2112) {
+                percentualIR = 0;
+            } else if (salarioBruto <= 2826.65) {
+                percentualIR = 7.5;
+            } else if (salarioBruto <= 3751.05) {
+                percentualIR = 15;
+            } else if (salarioBruto <= 4664.68) {
+                percentualIR = 22.5;
+            } else {
+                percentualIR = 27.5;
+            }
+
+            let ir = salarioBruto * percentualIR / 100;
+            let sindicato = salarioBruto * 3 / 100;
+            let fgts = salarioBruto * 11 / 100;
+
+            let totalDescontos = ir + sindicato;
+            let salarioLiquido = salarioBruto - totalDescontos;
+
+            document.write("<h2>Folha de Pagamento</h2>");
+            document.write("<table border='1'>");
+            document.write("<tr><th>Descrição</th><th>Valor</th></tr>");
+            document.write("<tr><td>Salário Bruto (" + valorHora + " x " + horasTrabalhadas + ")</td><td>R$ " + salarioBruto + "</td></tr>");
+            document.write("<tr><td>IR (" + percentualIR + "%)</td><td>R$ " + ir + "</td></tr>");
+            document.write("<tr><td>Sindicato (3%)</td><td>R$ " + sindicato + "</td></tr>");
+            document.write("<tr><td>FGTS (11%)</td><td>R$ " + fgts + "</td></tr>");
+            document.write("<tr><td>Total de descontos</td><td>R$ " + totalDescontos + "</td></tr>");
+            document.write("<tr><td>Salário Líquido</td><td>R$ " + salarioLiquido + "</td></tr>");
+            document.write("</table>");
+        }calcularFolha();
+    </script>
+
+</head>
+
+<body>
+<a href="index.html">Voltar a pagina inicial</a>
+</body>
+
+</html>

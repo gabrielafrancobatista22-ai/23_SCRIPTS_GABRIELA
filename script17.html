@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Script 17</title>
+     <style>
+    body{
+        background-color: #cd659b;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        align-items: center;
+    }
+ </style>
+    <script>
+
+        function centenasDezenasUnidades() {
+        
+            let numero = Number(prompt("Digite um número menor que 1000:"));
+            let centenas = parseInt(numero / 100);
+            let dezenas = parseInt((numero % 100) / 10);
+            let unidades = numero % 10;
+        
+            document.write("<table border='1'>");
+            document.write("<tr><th>Número</th><th>Resultado</th></tr>");
+            document.write("<tr><td>" + numero + "</td><td>");
+        
+            if (centenas > 0) {
+                document.write(centenas);
+        
+                if (centenas == 1) {
+                    document.write(" centena");
+                } else {
+                    document.write(" centenas");
+                }
+            }
+            if (dezenas > 0) {
+        
+                if (centenas > 0 && unidades > 0) {
+                    document.write(", ");
+                } else if (centenas > 0) {
+                    document.write(" e ");
+                }
+                document.write(dezenas);
+        
+                if (dezenas == 1) {
+                    document.write(" dezena");
+                } else {
+                    document.write(" dezenas");
+                }
+            }
+            if (unidades > 0) {
+        
+                if (centenas > 0 || dezenas > 0) {
+                    document.write(" e ");
+                }
+                document.write(unidades);
+        
+                if (unidades == 1) {
+                    document.write(" unidade");
+                } else {
+                    document.write(" unidades");
+                }
+            }
+            document.write("</td></tr>");
+            document.write("</table>");
+        
+        }centenasDezenasUnidades();
+        
+        </script>
+</head>
+<body>
+    <a href="index.html">Voltar para a pagina inicial</a>
+</body>
+</html>

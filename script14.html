@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Script 14</title>
+     <style>
+    body{
+        background-color:#b55a89;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        align-items: center;
+    }
+ </style>
+    <script>
+
+        function bissexto(){
+        
+            let ano = Number(prompt("Digite o ano:"));
+        
+            document.write("<table border='1'>");
+        
+            if((ano % 4 == 0 && ano % 100 != 0) || (ano % 400 == 0)){
+                document.write("<tr><td>" + ano + " é bissexto</td></tr>");
+            }
+            else{
+                document.write("<tr><td>" + ano + " não é bissexto</td></tr>");
+            }
+            document.write("</table>");
+        
+        } bissexto();
+        
+    </script>
+</head>
+<body>
+    <a href="index.html">Voltar a pagina inicial</a>
+</body>
+</html>

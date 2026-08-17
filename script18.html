@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Script 18</title>
+     <style>
+    body{
+        background-color: #e479b1;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        align-items: center;
+    }
+ </style>
+    <script type="text/javascript">
+        function caixaEletronico() {
+
+            let saque = Number(prompt("Digite o valor do saque:"));
+            if (saque < 10 || saque > 900) {
+                document.write("Valor inválido");
+            } else {
+        
+                let nota100 = parseInt(saque / 100);
+                saque = saque % 100;
+        
+                let nota50 = parseInt(saque / 50);
+                saque = saque % 50;
+        
+                let nota20 = parseInt(saque / 20);
+                saque = saque % 20;
+        
+                let nota10 = parseInt(saque / 10);
+        
+                document.write("<table border='1'>");
+                document.write("<tr><th>Nota</th><th>Quantidade</th></tr>");
+        
+                if (nota100 > 0) {
+                    document.write("<tr><td>R$ 100</td><td>" + nota100 + "</td></tr>");
+                }
+                if (nota50 > 0) {
+                    document.write("<tr><td>R$ 50</td><td>" + nota50 + "</td></tr>");
+                }
+                if (nota20 > 0) {
+                    document.write("<tr><td>R$ 20</td><td>" + nota20 + "</td></tr>");
+                }
+                if (nota10 > 0) {
+                    document.write("<tr><td>R$ 10</td><td>" + nota10 + "</td></tr>");
+                }
+                document.write("</table>");
+            }
+        } caixaEletronico();
+    </script>
+</head>
+<body>
+    <a href="index.html">Voltar para a pagina inicial</a>
+</body>
+</html>

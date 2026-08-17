@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Script 5</title>
+     <style>
+    body{
+        background-color: #f08dc0;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        align-items: center;
+    }
+ </style>
+    <script type="text/javascript">
+        function maiorEMenor() {
+            let num1 = parseInt(prompt("Digite o primeiro número:"));
+            let num2 = parseInt(prompt("Digite o segundo número:"));
+            let num3 = parseInt(prompt("Digite o terceiro número:"));
+            let maior;
+            let menor;
+        
+              if (num1 >= num2 && num1 >= num3) {
+                maior = num1;
+              } else if (num2 >= num1 && num2 >= num3) {
+                maior = num2;
+              } else {
+                maior = num3;
+              }
+        
+            if (num1 <= num2 && num1 <= num3) {
+                menor = num1;
+            } else if (num2 <= num1 && num2 <= num3) {
+                menor = num2;
+            } else {
+                menor = num3;
+            }
+         alert("Maior: " + maior + " Menor: " + menor);
+        }maiorEMenor();
+
+    </script>
+</head>
+<body>
+    <a href="index.html">Voltar para a pagina inicial </a>
+</body>
+</html>

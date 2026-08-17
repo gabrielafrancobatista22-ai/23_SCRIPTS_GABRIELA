@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Script 6</title>
+     <style>
+    body{
+        background-color: #ee73b3;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        align-items: center;
+    }
+ </style>
+    <script type="text/javascript">
+        function ajusteSalario() {
+            let salario = parseFloat(prompt("Digite o salário:"));
+        
+            let percentual;
+            let aumento;
+            let novoSalario;
+        
+            if (salario <= 1480) {
+                percentual = 20;
+            } else if (salario <= 1900) {
+                percentual = 15;
+            } else if (salario <= 2500) {
+                percentual = 10;
+            } else {
+                percentual = 5;
+            }
+            aumento = salario * percentual / 100;
+            novoSalario = salario + aumento;
+        
+            alert("Salário antes do reajuste: R$ " + salario);
+            alert("Percentual de aumento: " + percentual + "%");
+            alert("Valor do aumento: R$ " + aumento);
+            alert("Novo salário: R$ " + novoSalario);
+
+        }ajusteSalario();
+    </script>
+</head>
+<body>
+    <a href="index.html">Voltar a pagina inicial</a>
+</body>
+</html>

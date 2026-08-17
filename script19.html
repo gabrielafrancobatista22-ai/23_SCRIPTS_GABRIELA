@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Script 19</title>
+     <style>
+    body{
+        background-color: #cd6a9d;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        align-items: center;
+    }
+ </style>
+    <script type="text/javascript">
+        function verificarNumero() {
+
+            let numero = Number(prompt("Digite um número:"));
+        
+            document.write("<table border='1'>");
+            document.write("<tr><th>Número</th><th>Tipo</th></tr>");
+        
+            if (numero == parseInt(numero)) {
+                document.write("<tr><td>" + numero + "</td><td>Inteiro</td></tr>");
+            } else {
+                document.write("<tr><td>" + numero + "</td><td>Decimal</td></tr>");
+            }
+        
+            document.write("</table>");
+        }verificarNumero();
+    </script>
+</head>
+<body>
+    <a href="index.html">Voltar para pagina inicial</a>
+</body>
+</html>

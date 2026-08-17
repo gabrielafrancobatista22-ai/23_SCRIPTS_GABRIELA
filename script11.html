@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Script 11</title>
+     <style>
+    body{
+        background-color: #db67a3;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        align-items: center;
+    }
+ </style>
+    <script>
+
+        function calcularMedia() {
+        
+            let nota1 = Number(prompt("Digite a primeira nota:"));
+            let nota2 = Number(prompt("Digite a segunda nota:"));
+        
+            let media = (nota1 + nota2) / 2;
+        
+            let conceito;
+            let resultado;
+        
+            if (media >= 9) {
+                conceito = "A";
+                resultado = "APROVADO";
+            } else if (media >= 7.5) {
+                conceito = "B";
+                resultado = "APROVADO";
+            } else if (media >= 6) {
+                conceito = "C";
+                resultado = "APROVADO";
+            } else if (media >= 4) {
+                conceito = "D";
+                resultado = "REPROVADO";
+            } else {
+                conceito = "E";
+                resultado = "REPROVADO";
+            }
+            document.write("<table border='1'>");
+            document.write("<tr>");
+            document.write("<th>Nota 1</th>");
+            document.write("<th>Nota 2</th>");
+            document.write("<th>Média</th>");
+            document.write("<th>Conceito</th>");
+            document.write("<th>Resultado</th>");
+            document.write("</tr>");
+        
+            document.write("<tr>");
+            document.write("<td>" + nota1 + "</td>");
+            document.write("<td>" + nota2 + "</td>");
+            document.write("<td>" + media + "</td>");
+            document.write("<td>" + conceito + "</td>");
+            document.write("<td>" + resultado + "</td>");
+            document.write("</tr>");
+        
+            document.write("</table>");
+        }calcularMedia();
+    </script>
+</head>
+<body>
+    <a href="index.html">Voltar para a pagina inicial</a>
+</body>
+</html>

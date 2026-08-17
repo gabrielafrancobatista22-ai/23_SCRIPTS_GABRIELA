@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Script 6</title>
+     <style>
+    body{
+        background-color: #c75f95;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        align-items: center;
+    }
+ </style>
+    <script type="text/javascript">
+        function ordemDecrescente() {
+            let num1 = parseInt(prompt("Digite o primeiro número:"));
+            let num2 = parseInt(prompt("Digite o segundo número:"));
+            let num3 = parseInt(prompt("Digite o terceiro número:"));
+        
+            if (num1 >= num2 && num2 >= num3) {
+                alert(num1 + ", " + num2 + ", " + num3);
+            } else if (num1 >= num3 && num3 >= num2) {
+                alert(num1 + ", " + num3 + ", " + num2);
+            } else if (num2 >= num1 && num1 >= num3) {
+                alert(num2 + ", " + num1 + ", " + num3);
+            } else if (num2 >= num3 && num3 >= num1) {
+                alert(num2 + ", " + num3 + ", " + num1);
+            } else if (num3 >= num1 && num1 >= num2) {
+                alert(num3 + ", " + num1 + ", " + num2);
+            } else {
+                alert(num3 + ", " + num2 + ", " + num1);
+            }
+         } ordemDecrescente();
+    </script>
+</head>
+<body>
+    <a href="index.html">Voltar para a pagina inicial</a>
+</body>
+</html>

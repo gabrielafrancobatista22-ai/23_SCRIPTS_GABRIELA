@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Script 21</title>
+     <style>
+    body{
+        background-color: #cc6e9f;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        align-items: center;
+    }
+ </style>
+    <script type="text/javascript">
+        function classificaCrime() {
+    let respostas = 0;
+
+    let resposta = prompt("Telefonou para a vítima? (sim ou nao)");
+    if (resposta == "sim") {
+        respostas++;
+    }
+    resposta = prompt("Esteve no local do crime? (sim ou nao)");
+    if (resposta == "sim") {
+        respostas++;
+    }
+    resposta = prompt("Mora perto da vítima? (sim ou nao)");
+    if (resposta == "sim") {
+        respostas++;
+    }
+    resposta = prompt("Devia para a vítima? (sim ou nao)");
+    if (resposta == "sim") {
+        respostas++;
+    }
+    resposta = prompt("Já trabalhou com a vítima? (sim ou nao)");
+    if (resposta == "sim") {
+        respostas++;
+    }
+    if (respostas == 2) {
+        alert("Classificação: Suspeita");
+    } else if (respostas == 3 || respostas == 4) {
+        alert("Classificação: Cúmplice");
+    } else if (respostas == 5) {
+        alert("Classificação: Assassino");
+    } else {
+        alert("Classificação: Inocente");
+    }
+}classificaCrime();
+    </script>
+</head>
+<body>
+    <a href="index.html">Voltar para a pagina inicial</a>
+</body>
+</html>

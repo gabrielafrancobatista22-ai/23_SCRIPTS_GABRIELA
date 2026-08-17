@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Script 23</title>
+     <style>
+    body{
+        background-color: #eb7eb6;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        align-items: center;
+    }
+ </style>
+    <script type="text/javascript">
+       
+       function calcularCompra() {
+    let morango = Number(prompt("Digite a quantidade de morangos (kg):"));
+    let maca = Number(prompt("Digite a quantidade de maçãs (kg):"));
+    let precoMorango;
+    let precoMaca;
+
+    if (morango <= 5) {
+        precoMorango = 24.00;
+    } else {
+        precoMorango = 20.00;
+    }
+
+    if (maca <= 5) {
+        precoMaca = 14.80;
+    } else {
+        precoMaca = 12.40;
+    }
+
+    let totalMorango = morango * precoMorango;
+    let totalMaca = maca * precoMaca;
+
+    let total = totalMorango + totalMaca;
+    let pesoTotal = morango + maca;
+
+    if (pesoTotal > 12 || total > 180) {
+        total = total * 0.90;
+    }
+
+    alert("Valor total: R$ " + total.toFixed(2));
+}calcularCompra();
+
+    </script>
+</head>
+<body>
+    <a href="index.html">Voltar para a pagina inicial</a>
+</body>
+</html>

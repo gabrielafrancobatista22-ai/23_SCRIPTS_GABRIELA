@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Script 16</title>
+     <style>
+    body{
+        background-color:#c86a9b;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        align-items: center;
+    }
+ </style>
+    <script>
+
+        function verificarNumero(){
+        
+            let numero = Number(prompt("Digite um número inteiro:"));
+            document.write("<table border='1'>");
+            if(numero % 2 == 0){
+                document.write("<tr><td>" + numero + "</td><td>Par</td></tr>");
+            }
+            else{
+                document.write("<tr><td>" + numero + "</td><td>Ímpar</td></tr>");
+            }
+        
+            document.write("</table>");
+        
+        } verificarNumero();
+        
+        </script>
+        
+</head>
+<body>
+    <a href="index.html">Voltar para a pagina inicial</a>
+</body>
+</html>

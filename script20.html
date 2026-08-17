@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Script 20</title>
+     <style>
+    body{
+        background-color: #f084bc;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        align-items: center;
+    }
+ </style>
+    <script type="text/javascript">
+       function calculadora() {
+    let numero1 = Number(prompt("Digite o primeiro número:"));
+    let numero2 = Number(prompt("Digite o segundo número:"));
+    let operacao = prompt("Qual operação deseja fazer? (+, -, * ou /)");
+    let resultado;
+
+    if (operacao == "+") {
+        resultado = numero1 + numero2;
+    } else if (operacao == "-") {
+        resultado = numero1 - numero2;
+    } else if (operacao == "*") {
+        resultado = numero1 * numero2;
+    } else if (operacao == "/") {
+        resultado = numero1 / numero2;
+    } else {
+        alert("Operação inválida.");
+        return;
+    }
+
+    let parOuImpar;
+    if (resultado % 2 == 0) {
+        parOuImpar = "Par";
+    } else {
+        parOuImpar = "Ímpar";
+    }
+
+    let positivoOuNegativo;
+    if (resultado >= 0) {
+        positivoOuNegativo = "Positivo";
+    } else {
+        positivoOuNegativo = "Negativo";
+    }
+
+    let inteiroOuDecimal;
+    if (resultado % 1 == 0) {
+        inteiroOuDecimal = "Inteiro";
+    } else {
+        inteiroOuDecimal = "Decimal";
+    }
+
+    alert(
+        "Resultado: " + resultado +
+        "\n" +
+        "O número é " + parOuImpar +
+        ", " + positivoOuNegativo +
+        " e " + inteiroOuDecimal + "."
+    );
+}calculadora();
+    </script>
+</head>
+<body>
+    <a href="index.html">Voltar a pagina inicial</a>
+</body>
+</html>

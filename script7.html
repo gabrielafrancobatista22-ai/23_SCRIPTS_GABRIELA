@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Script 6</title>
+     <style>
+    body{
+        background-color: #d7619e;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        align-items: center;
+    }
+ </style>
+    <script type="text/javascript">
+        function turnoEstudo() {
+            let turno = prompt("Digite M para Matutino, V para Vespertino ou N para Noturno:");
+        
+            if (turno == "M" || turno == "m") {
+                alert("Bom Dia!");
+            } else if (turno == "V" || turno == "v") {
+                alert("Boa Tarde!");
+            } else if (turno == "N" || turno == "n") {
+                alert("Boa Noite!");
+            } else {
+                alert("Valor Inválido!");
+            }
+        } turnoEstudo();
+    </script>
+</head>
+<body>
+    <a href="index.html">Voltar para a pagina inicial</a>
+</body>
+</html>

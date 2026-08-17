@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Script 12</title>
+     <style>
+    body{
+        background-color: #ee71b2;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        align-items: center;
+    }
+ </style>
+<script>
+
+    function triangulo(){
+    
+        let lado1 = Number(prompt("Digite o primeiro lado:"));
+        let lado2 = Number(prompt("Digite o segundo lado:"));
+        let lado3 = Number(prompt("Digite o terceiro lado:"));
+        document.write("<table border='1'>");
+        if(lado1 + lado2 > lado3 &&
+           lado1 + lado3 > lado2 &&
+           lado2 + lado3 > lado1){
+            let tipo;
+            if(lado1 == lado2 && lado2 == lado3){
+                tipo = "Equilátero";
+            }
+            else if(lado1 == lado2 || lado1 == lado3 || lado2 == lado3){
+                tipo = "Isósceles";
+            }
+            else{
+                tipo = "Escaleno";
+            }
+            document.write("<tr><th>Resultado</th></tr>");
+            document.write("<tr><td>Forma um triângulo " + tipo + "</td></tr>");
+        }
+        else{
+            document.write("<tr><th>Resultado</th></tr>");
+            document.write("<tr><td>Não forma um triângulo</td></tr>");
+        }
+        document.write("</table>");
+    }triangulo();
+    
+    </script>
+</head>
+<body>
+    <a href="index.html">Voltar para a pagina inicial</a>
+</body>
+</html>

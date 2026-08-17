@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Script 3</title>
+     <style>
+    body{
+        background-color: #f88bc3;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        align-items: center;
+    }
+ </style>
+    <script type="text/javascript">
+        function trocarValores() {
+            let num1 = parseInt(prompt("Digite o primeiro número:"));
+            let num2 = parseInt(prompt("Digite o segundo número:"));
+        
+            alert("Antes da troca: num1 = " + num1 + " e num2 = " + num2);
+        
+            let aux = num1;
+            num1 = num2;
+            num2 = aux;
+            alert("Depois da troca: num1 = " + num1 + " e num2 = " + num2);
+        } trocarValores();
+
+    </script>
+</head>
+<body>
+    <a href="index.html">Voltar para pagina inicial</a>
+</body>
+</html>

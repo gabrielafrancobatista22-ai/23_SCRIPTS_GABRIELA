@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Script 15</title>
+     <style>
+    body{
+        background-color: #bf6493;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        align-items: center;
+    }
+ </style>
+    <script>
+
+        function validarData(){
+        
+            let dia = Number(prompt("Digite o dia:"));
+            let mes = Number(prompt("Digite o mês:"));
+            let ano = Number(prompt("Digite o ano:"));
+        
+            let valida = true;
+        
+            if(mes < 1 || mes > 12){
+                valida = false;
+            }
+            if(dia < 1 || dia > 31){
+                valida = false;
+            }
+            if((mes == 4 || mes == 6 || mes == 9 || mes == 11) && dia > 30){
+                valida = false;
+            }
+            if(mes == 2 && dia > 29){
+                valida = false;
+            }
+            document.write("<table border='1'>");
+        
+            if(valida){
+                document.write("<tr><td>Data válida</td></tr>");
+            }
+            else{
+                document.write("<tr><td>Data inválida</td></tr>");
+            }
+        
+            document.write("</table>");
+        
+        }validarData();
+        
+        </script>
+        
+</head>
+<body>
+    <a href="index.html">Voltar para pagina inicial</a>
+</body>
+</html>
